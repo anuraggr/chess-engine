@@ -6,6 +6,16 @@ It's currently rated around **~2000** on Lichess and plays 24/7 as a bot. I'd lo
 
 **→ [Challenge it on Lichess](https://lichess.org/@/snowfishBot)**
 
+<p align="center">
+  <img src="assets/lichess-rapid-stats.png" width="820" alt="snowfishBot rapid statistics on Lichess">
+</p>
+<p align="center"><i>Rapid rating 2061, better than 96.4% of rapid players, over 1,936 rated games.</i></p>
+
+<p align="center">
+  <img src="assets/lichess-rating-history.png" width="820" alt="snowfishBot rating history on Lichess">
+</p>
+<p align="center"><i>Rating history across bullet, blitz, and rapid, with over 41 days of playing time.</i></p>
+
 ---
 
 ## Why?
